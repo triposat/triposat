@@ -3,11 +3,11 @@ Doccraft works with companies that build proxies, scraping APIs, headless browse
 **How I work**
 
 - I use your product the way developers do, before planning anything.
-- I find what developers value, where they get stuck, and where a guide helps most.
+- I find what developers value, where they get stuck, and where content helps most.
 - I build the content strategy with your product, engineering, marketing and SEO teams.
 - My guides include working code, sample apps or demos that developers can run.
 - I fact-check every claim and number before anything goes live.
-- Your product team gets direct product feedback from hands-on use.
+- Your product team gets direct feedback from hands-on use.
 - I own the work end to end, from research to delivery. You work directly with the person doing it.
 
 **What I deliver**
