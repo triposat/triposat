@@ -1,10 +1,10 @@
 <img src="assets/banner.png" alt="" width="100%">
 
-### Developer content for web data and AI infrastructure
+### Developer marketing for web data and AI infrastructure
 
-I'm Satyam, founder of [Doccraft](https://doccraft.dev). I write for proxy, scraping, browser and AI infrastructure companies, and most of my work is built on working code and hands-on tests.
+I'm Satyam, founder of [Doccraft](https://doccraft.dev). We work with proxy, scraping, browser and AI infrastructure companies on content grounded in hands-on engineering.
 
-**What I write**
+**What we deliver**
 
 <img src="assets/chart.svg" width="16" height="16" alt=""> &nbsp;Original research and benchmarks<br>
 <img src="assets/pages.svg" width="16" height="16" alt=""> &nbsp;Technical guides and tutorials<br>
@@ -14,6 +14,6 @@ I'm Satyam, founder of [Doccraft](https://doccraft.dev). I write for proxy, scra
 
 **Clients**
 
-Bright Data, Apify, Decodo, ScrapingBee, Gologin and Evomi, among others. I also run independent research on how web data tools behave on real websites.
+Bright Data, Apify, Decodo, ScrapingBee, Gologin and Evomi, among others. Alongside client work, Doccraft publishes independent research on how web data tools behave on real websites.
 
 <img src="assets/mail.svg" width="16" height="16" alt=""> &nbsp;[hello@doccraft.dev](mailto:hello@doccraft.dev) &nbsp;·&nbsp; [doccraft.dev](https://doccraft.dev)
