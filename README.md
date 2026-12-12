@@ -9,7 +9,9 @@ Doccraft works with companies that build proxies, scraping APIs, browsers and AI
 We decide what is worth measuring, and design tests that are fair to every tool.<br>
 We know how production teams really run these tools, so the content fits real use, not demos.<br>
 We separate real findings from noise before we publish anything.<br>
+We tell you early when a topic or claim won't hold up with engineers.<br>
 We write for experienced engineers, so we skip the basics and focus on what they don't know yet.<br>
+We plan content around the questions developers ask in search and in AI assistants.<br>
 We work with product and engineering teams to shape how new releases are explained.
 
 **What we deliver**
