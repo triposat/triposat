@@ -1,5 +1,3 @@
-<img src="assets/banner.png" alt="" width="100%">
-
 Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. We combine hands-on testing with deep knowledge of this industry, and turn both into content that developers and technical buyers trust.
 
 **How we work**
