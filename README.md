@@ -1,14 +1,14 @@
-Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. We combine hands-on testing with deep knowledge of this industry, and turn both into content that developers and technical buyers trust.
+Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. We know this industry well, test products hands-on, and turn the results into content that developers and technical buyers trust.
 
 **How we work**
 
-We decide what is worth measuring, and design benchmarks that are fair to all the tools we compare.<br>
-We know how teams run these tools in production, so the content shows real use, not demos.<br>
-We separate real findings from noise, and report what the data shows.<br>
-We make complex products easy to understand, at the right depth for each reader.<br>
-We propose the topics ourselves, based on what people ask in search engines and AI assistants.<br>
-We tell you early if a topic or claim is not strong enough for your audience.<br>
-We work closely with your product and engineering teams to help decide how new releases are explained.
+We choose what to measure and run fair benchmarks.<br>
+We know how teams use these tools in production. Our content shows real use, not demos.<br>
+We separate real results from noise and report what the data shows.<br>
+We make complex products easy to understand.<br>
+We suggest the topics, based on what people ask in search engines and AI assistants.<br>
+We tell you early if a topic or claim is weak.<br>
+We work closely with your product and engineering teams on new releases.
 
 **What we deliver**
 
