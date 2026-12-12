@@ -1,22 +1,23 @@
-Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. We know this industry well, test products hands-on, and turn the results into content that developers and technical buyers trust.
+Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. I bring deep expertise in this industry, test products hands-on, and turn the results into content that developers and technical buyers trust.
 
-**How we work**
+**How I work**
 
-- We choose what to measure and run fair benchmarks.
-- We know how teams use these tools in production. Our content shows real use, not demos.
-- We separate real results from noise and report what the data shows.
-- We make complex products easy to understand.
-- We suggest the topics, based on what people ask in search engines and AI assistants.
-- We tell you early if a topic or claim is weak.
-- We work closely with your product and engineering teams on new releases.
+- I use your product the way developers do, before planning anything.
+- I find what developers value, where they get stuck, and where a guide helps most.
+- I build the content strategy with your product, engineering, marketing and SEO teams.
+- My guides include working code, sample apps or demos that developers can run.
+- I fact-check every claim and number before anything goes live.
+- Your product team gets direct product feedback from hands-on use.
+- I own the work end to end, from research to delivery. You work directly with the person doing it.
 
-**What we deliver**
+**What I deliver**
 
-- Original research and benchmarks
-- Technical guides and tutorials
-- Integration guides and sample projects
-- Documentation
-- Product comparisons
 - Content strategy
+- Original research and benchmarks
+- Technical articles and tutorials
+- Integration guides
+- Sample apps and demos
+- Documentation
+- Case studies and comparison pages
 
 Clients include Bright Data, Apify, Decodo, ScrapingBee, Gologin and Evomi.
