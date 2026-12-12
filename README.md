@@ -19,5 +19,3 @@ Doccraft works with companies that build proxies, scraping APIs, headless browse
 - Sample apps and demos
 - Documentation
 - Case studies and comparison pages
-
-Clients include Bright Data, Apify, Decodo, ScrapingBee, Gologin and Evomi.
