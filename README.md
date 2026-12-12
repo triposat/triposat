@@ -2,17 +2,17 @@
 
 ### Developer marketing for web data and AI infrastructure
 
-Doccraft works with companies that build proxies, scraping APIs, browsers and AI infrastructure. We combine hands-on testing with deep knowledge of this industry, and turn both into content that developers and technical buyers trust.
+Doccraft works with companies that build proxies, scraping APIs, headless browsers and AI infrastructure. We combine hands-on testing with deep knowledge of this industry, and turn both into content that developers and technical buyers trust.
 
 **How we work**
 
-We decide what is worth measuring, and design tests that are fair to every tool.<br>
-We know how teams run these tools in production, so the content reflects real use, not demos.<br>
+We decide what is worth measuring, and design benchmarks that are fair to all the tools we compare.<br>
+We know how teams run these tools in production, so the content shows real use, not demos.<br>
 We separate real findings from noise, and report what the data shows.<br>
 We make complex products easy to understand, at the right depth for each reader.<br>
-We propose the topics ourselves, based on what people ask in search and in AI assistants.<br>
-We tell you early when a topic or claim won't hold up with your audience.<br>
-We work closely with your product and engineering teams to shape how new releases are explained.
+We propose the topics ourselves, based on what people ask in search engines and AI assistants.<br>
+We tell you early if a topic or claim is not strong enough for your audience.<br>
+We work closely with your product and engineering teams to help decide how new releases are explained.
 
 **What we deliver**
 
